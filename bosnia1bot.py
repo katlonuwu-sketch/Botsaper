@@ -32,7 +32,7 @@ async def bot_activity():
     while True:
         try:
             requests.post(
-                "https://checkbot-production-b44c.up.railway.app/bot_activity",
+                "https://checkbot-production-2d36.up.railway.app/bot_activity",
                 json={
                     "bot_id": "Saperbot",
                     "status": "working"
